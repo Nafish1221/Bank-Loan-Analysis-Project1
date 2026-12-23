@@ -101,20 +101,6 @@ Created an interactive Tableau dashboard to visualize loan data and customer bor
 - Fully Paid Loans
 - Charged-Off Loans
 
-## 7. Project Screenshots
-### Excel Analysis
-
-![Excel Analysis](Dashboard_Preview.png)
-### SQL Query Analysis
-
-![SQL Queries](sql queries.png)
-### Power BI Dashboard
-
-![Power BI Dashboard](Dashboard_Preview_Bi.png.png)
-### Tableau Dashboard
-
-![Tableau Dashboard](Dashboard_preview_tableau.png.png)
-
 ## 9. Key Business Insights
 - Analyzed customer loan borrowing patterns.
 - Evaluated loan repayment performance.
