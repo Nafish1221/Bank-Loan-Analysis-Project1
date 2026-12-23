@@ -1,10 +1,10 @@
-# Bank-Loan-Analysis-Project1
+# Bank-Loan-Analysis-Project1 🏦
 
-## 1. Project Overview
+## 1. Project Overview 👥
 
 This project focuses on analyzing bank loan data using Excel, SQL, Power BI, and Tableau. The objective is to understand customer borrowing behavior, loan performance, repayment trends, and financial risk through data cleaning, analysis, and interactive dashboards.
 
-## 2. Project Objectives
+## 2. Project Objectives 
 
 - Analyze total loan applications.
 - Calculate total funded and received amounts.
@@ -14,7 +14,7 @@ This project focuses on analyzing bank loan data using Excel, SQL, Power BI, and
 - Understand loan purposes and customer employment trends.
 - Create interactive dashboards for business insights.
 
-## 3. Tools and Technologies
+## 3. Tools and Technologies 💵
 
 | Tool | Purpose |
 |---|---|
@@ -37,7 +37,7 @@ This project focuses on analyzing bank loan data using Excel, SQL, Power BI, and
 
 ## 5. Project Modules
 
-### Module 1: Data Cleaning Using Excel
+### Module 1: Data Cleaning Using Excel 
 
 - Removed duplicate records.
 - Reviewed missing values.
